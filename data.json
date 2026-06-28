@@ -1,8 +1,208 @@
 {
-  "generatedAt": "2026-06-28T08:38:23.499Z",
-  "count": 1,
-  "totalSpent": 4250,
+  "generatedAt": "2026-06-28T14:44:22.819Z",
+  "count": 26,
+  "totalSpent": 10178,
   "pingus": [
+    {
+      "id": "38dfb280ccbe81dea1e8d9b986206a97",
+      "name": "Pinga 萬年曆",
+      "image": "images/38dfb280ccbe81dea1e8d9b986206a97.jpg",
+      "purchaseInfo": "🐹 前主管贈送",
+      "purchaseUrl": null,
+      "price": 0
+    },
+    {
+      "id": "38dfb280ccbe81eda941ef3a06d68a42",
+      "name": "Pingu 萬年曆",
+      "image": "images/38dfb280ccbe81eda941ef3a06d68a42.jpg",
+      "purchaseInfo": "🐹 前主管贈送",
+      "purchaseUrl": null,
+      "price": 0
+    },
+    {
+      "id": "38dfb280ccbe8127ac76f55b2930dd3f",
+      "name": "Pingu 驚喜迷你場景系列",
+      "image": "images/38dfb280ccbe8127ac76f55b2930dd3f.jpg",
+      "purchaseInfo": "711",
+      "purchaseUrl": null,
+      "price": 150
+    },
+    {
+      "id": "38dfb280ccbe81ec94aeccb7d605daf9",
+      "name": "Pingu 毛帽雪橇溜冰場景公仔",
+      "image": "images/38dfb280ccbe81ec94aeccb7d605daf9.jpg",
+      "purchaseInfo": "711",
+      "purchaseUrl": null,
+      "price": 150
+    },
+    {
+      "id": "38dfb280ccbe81d0a000c6b2b0b27ed1",
+      "name": "Pingu 奇趣場景系列 - 衝浪",
+      "image": "images/38dfb280ccbe81d0a000c6b2b0b27ed1.jpg",
+      "purchaseInfo": "台北玩具展",
+      "purchaseUrl": null,
+      "price": 199
+    },
+    {
+      "id": "38dfb280ccbe81af9604d0b2bf6cece3",
+      "name": "Pingu 貪吃小鵝系列 - 火鍋 Pingu",
+      "image": "images/38dfb280ccbe81af9604d0b2bf6cece3.jpg",
+      "purchaseInfo": "朋友贈送",
+      "purchaseUrl": null,
+      "price": 0
+    },
+    {
+      "id": "38dfb280ccbe814eb7f7f057472d954b",
+      "name": "Pingu 奇趣場景系列 - 魚罐頭",
+      "image": "images/38dfb280ccbe814eb7f7f057472d954b.jpg",
+      "purchaseInfo": "台北玩具展",
+      "purchaseUrl": null,
+      "price": 199
+    },
+    {
+      "id": "38dfb280ccbe81e78585faff010ba61f",
+      "name": "Pingu 陶瓷馬克杯",
+      "image": "images/38dfb280ccbe81e78585faff010ba61f.jpg",
+      "purchaseInfo": "馬克圖布官網",
+      "purchaseUrl": "https://tw.martube.com/products/martube-%E4%BC%81%E9%B5%9D%E5%AE%B6%E6%97%8F-pingu-%E5%A4%A7%E5%98%B4%E9%80%A0%E5%9E%8B%E9%A6%AC%E5%85%8B%E6%9D%AF?variant=51563645337881",
+      "price": 580
+    },
+    {
+      "id": "38dfb280ccbe81f1a87bfb33d920d988",
+      "name": "Pingu 水果系列 - 西瓜 Pingu",
+      "image": "images/38dfb280ccbe81f1a87bfb33d920d988.jpg",
+      "purchaseInfo": "台北車站",
+      "purchaseUrl": null,
+      "price": 300
+    },
+    {
+      "id": "38dfb280ccbe812e811ae8c442c34e8b",
+      "name": "Pingu 水果系列 - 香蕉 Pingu",
+      "image": "images/38dfb280ccbe812e811ae8c442c34e8b.jpg",
+      "purchaseInfo": "台北車站",
+      "purchaseUrl": null,
+      "price": 300
+    },
+    {
+      "id": "38dfb280ccbe811f9a01e35bd27b825b",
+      "name": "Pingu 熊熊兔兔系列 - 熊熊 Pingu",
+      "image": "images/38dfb280ccbe811f9a01e35bd27b825b.jpg",
+      "purchaseInfo": "Pingu 快閃店 - 忠孝復興 SOGO",
+      "purchaseUrl": null,
+      "price": 380
+    },
+    {
+      "id": "38dfb280ccbe81b7a6bac846ba388641",
+      "name": "Pingu 出遊系列 - 派對帽",
+      "image": "images/38dfb280ccbe81b7a6bac846ba388641.jpg",
+      "purchaseInfo": "一番賞",
+      "purchaseUrl": null,
+      "price": 380
+    },
+    {
+      "id": "38dfb280ccbe81d69a51ec9d1ca208db",
+      "name": "Pinga 妹妹白色絨毛娃娃",
+      "image": "images/38dfb280ccbe81d69a51ec9d1ca208db.jpg",
+      "purchaseInfo": "信義誠品快閃店（有人贈送）",
+      "purchaseUrl": null,
+      "price": 0
+    },
+    {
+      "id": "38dfb280ccbe81f082f2d1d0d430421c",
+      "name": "Pingu 絨毛娃娃",
+      "image": "images/38dfb280ccbe81f082f2d1d0d430421c.jpg",
+      "purchaseInfo": "信義誠品快閃店（有人贈送）",
+      "purchaseUrl": null,
+      "price": 0
+    },
+    {
+      "id": "38dfb280ccbe81a7a723fbeb00c22065",
+      "name": "Pingu 迴力車",
+      "image": "images/38dfb280ccbe81a7a723fbeb00c22065.jpg",
+      "purchaseInfo": "板橋環球快閃店",
+      "purchaseUrl": null,
+      "price": 250
+    },
+    {
+      "id": "38dfb280ccbe819f99f5d0645b78506c",
+      "name": "Pingu 飲料提袋",
+      "image": "images/38dfb280ccbe819f99f5d0645b78506c.jpg",
+      "purchaseInfo": "五桐號活動",
+      "purchaseUrl": null,
+      "price": null
+    },
+    {
+      "id": "38dfb280ccbe81ea84adfccd9ed4d535",
+      "name": "Pingu 百變小劇場 - 面具 Pingu",
+      "image": "images/38dfb280ccbe81ea84adfccd9ed4d535.jpg",
+      "purchaseInfo": null,
+      "purchaseUrl": null,
+      "price": 380
+    },
+    {
+      "id": "38dfb280ccbe81b097c2c66988cf3e0c",
+      "name": "Pingu 45 週年系列 - Pinga 優雅",
+      "image": "images/38dfb280ccbe81b097c2c66988cf3e0c.jpg",
+      "purchaseInfo": "三和夜市內",
+      "purchaseUrl": null,
+      "price": 480
+    },
+    {
+      "id": "38dfb280ccbe8115b33bdc478ceb7372",
+      "name": "Pingu 百變小劇場 - 魔術師",
+      "image": "images/38dfb280ccbe8115b33bdc478ceb7372.jpg",
+      "purchaseInfo": null,
+      "purchaseUrl": null,
+      "price": 380
+    },
+    {
+      "id": "38dfb280ccbe81aaba6bf21bd99fc684",
+      "name": "Pingu 毛絨零錢包吊飾（Pingu™）",
+      "image": "images/38dfb280ccbe81aaba6bf21bd99fc684.jpg",
+      "purchaseInfo": "Pingu 快閃店 - 忠孝復興 SOGO",
+      "purchaseUrl": null,
+      "price": 370
+    },
+    {
+      "id": "38dfb280ccbe81b38e66e647cecc5724",
+      "name": "Pingu MINI MEME - 燈芯絨手提袋",
+      "image": "images/38dfb280ccbe81b38e66e647cecc5724.jpg",
+      "purchaseInfo": "三和夜市內",
+      "purchaseUrl": null,
+      "price": 380
+    },
+    {
+      "id": "38dfb280ccbe8143957de32c089b21fd",
+      "name": "Pingu 躲貓貓系列 - 睡袋 Pingu",
+      "image": "images/38dfb280ccbe8143957de32c089b21fd.jpg",
+      "purchaseInfo": null,
+      "purchaseUrl": null,
+      "price": 300
+    },
+    {
+      "id": "38dfb280ccbe81ddb4b1cf6e9343ed39",
+      "name": "Pingu MINI MEME - 向日葵 Pingu",
+      "image": "images/38dfb280ccbe81ddb4b1cf6e9343ed39.jpg",
+      "purchaseInfo": "三和夜市內",
+      "purchaseUrl": null,
+      "price": null
+    },
+    {
+      "id": "38dfb280ccbe81209cc9d5a4d6c876b9",
+      "name": "Pingu MINI MEME 系列 - 毛絨大臉款＋小企鵝",
+      "image": "images/38dfb280ccbe81209cc9d5a4d6c876b9.jpg",
+      "purchaseInfo": "三和夜市內",
+      "purchaseUrl": null,
+      "price": 380
+    },
+    {
+      "id": "38dfb280ccbe8142b97cd62a127541d3",
+      "name": "Pingu 收納包",
+      "image": "images/38dfb280ccbe8142b97cd62a127541d3.jpg",
+      "purchaseInfo": "Pingu 快閃店 - 忠孝復興 SOGO",
+      "purchaseUrl": null,
+      "price": 370
+    },
     {
       "id": "37dfb280ccbe8017900af2ea7c7f3dd2",
       "name": "企鵝大王",
