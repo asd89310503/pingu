@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pingu 家族 · 24 奇怪星球</title>
+  <meta name="description" content="24 奇怪星球的 Pingu 企鵝收藏——我們到底養了幾隻 Pingu？" />
+  <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🐧&lt;/text&gt;&lt;/svg&gt;" />
+  <!-- 手寫風字體：LXGW 文楷 TC -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-tc-webfont@1.7.0/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🐧 24 奇怪星球</div>
+  </header>
+
+  <main>
+    <!-- 計數器 -->
+    <section class="counter" id="counter">
+      <div class="counter-label">我們目前養了</div>
+      <div class="counter-number"><span id="count">…</span><span class="counter-unit">隻 Pingu</span></div>
+      <div class="counter-egg" id="egg"></div>
+    </section>
+
+    <!-- Pingu 卡片牆 -->
+    <section class="grid" id="grid" aria-label="Pingu 列表"></section>
+
+    <!-- 空狀態 -->
+    <section class="empty" id="empty" hidden>
+      <div class="empty-emoji">🐧</div>
+      <p>還沒有 Pingu 入住，敬請期待！</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="ig-link" href="https://www.instagram.com/24_planet_daily/" target="_blank" rel="noopener">
+      📸 追蹤我們的 Instagram
+    </a>
+    <div class="footer-note">© 24 奇怪星球 · Pingu 家族</div>
+  </footer>
+
+  <!-- 詳情彈窗 -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button class="modal-close" data-close aria-label="關閉">✕</button>
+      <div class="modal-img-wrap"><img id="modal-img" alt="" /></div>
+      <h2 class="modal-name" id="modal-name"></h2>
+      <dl class="modal-meta">
+        <div class="meta-row" id="meta-purchase" hidden>
+          <dt>購買資訊</dt><dd id="modal-purchase"></dd>
+        </div>
+        <div class="meta-row" id="meta-price" hidden>
+          <dt>價錢</dt><dd id="modal-price"></dd>
+        </div>
+      </dl>
+      <!-- 預留：未來「出現影片」連動區塊 -->
+      <div class="modal-videos" id="modal-videos" hidden></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-06-28T08:38:23.499Z",
+  "count": 1,
+  "totalSpent": 4250,
+  "pingus": [
+    {
+      "id": "37dfb280ccbe8017900af2ea7c7f3dd2",
+      "name": "企鵝大王",
+      "image": "images/37dfb280ccbe8017900af2ea7c7f3dd2.jpg",
+      "purchaseInfo": "山莫旗艦店",
+      "purchaseUrl": "https://world.taobao.com/item/797137484087.htm?spm=a21wu.11804641-tw.shop-content.8.78d55ccdP86OMS",
+      "price": 4250
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# 金鑰：絕不上傳
+.env
+
+# 系統 / 編輯器
+.DS_Store
+node_modules/
+*.log
+
+# 編輯暫存檔
+*.tmp.*
